@@ -1,0 +1,161 @@
+{
+  "dataset": {
+    "n_rows": 2000,
+    "n_features": 10,
+    "churn_rate": 0.151,
+    "train_rows": 1600,
+    "test_rows": 400
+  },
+  "cv_results": {
+    "Logistic Regression": {
+      "accuracy": {
+        "mean": 0.6731250000000001,
+        "std": 0.023518609652783455
+      },
+      "precision": {
+        "mean": 0.27514246897950345,
+        "std": 0.025014845848180218
+      },
+      "recall": {
+        "mean": 0.7066326530612245,
+        "std": 0.052341181120194126
+      },
+      "f1": {
+        "mean": 0.3957689489705545,
+        "std": 0.032447694076199386
+      },
+      "roc_auc": {
+        "mean": 0.7715645183350093,
+        "std": 0.027298598852846915
+      }
+    },
+    "Random Forest": {
+      "accuracy": {
+        "mean": 0.784375,
+        "std": 0.018540496217739146
+      },
+      "precision": {
+        "mean": 0.3205042203600049,
+        "std": 0.053350035116365845
+      },
+      "recall": {
+        "mean": 0.3799319727891156,
+        "std": 0.06722453746726713
+      },
+      "f1": {
+        "mean": 0.3469370369464123,
+        "std": 0.057582907930871396
+      },
+      "roc_auc": {
+        "mean": 0.739512868108498,
+        "std": 0.03451116496840784
+      }
+    },
+    "Gradient Boosting": {
+      "accuracy": {
+        "mean": 0.8418749999999999,
+        "std": 0.005077524002897479
+      },
+      "precision": {
+        "mean": 0.41905023081493675,
+        "std": 0.093743389268889
+      },
+      "recall": {
+        "mean": 0.11556122448979592,
+        "std": 0.03555337088798261
+      },
+      "f1": {
+        "mean": 0.17917039847921032,
+        "std": 0.048151335074813346
+      },
+      "roc_auc": {
+        "mean": 0.7318470261720925,
+        "std": 0.035320929141891624
+      }
+    }
+  },
+  "test_results": {
+    "Logistic Regression": {
+      "accuracy": 0.6475,
+      "precision": 0.24203821656050956,
+      "recall": 0.6333333333333333,
+      "f1": 0.35023041474654376,
+      "roc_auc": 0.7158333333333332
+    },
+    "Random Forest": {
+      "accuracy": 0.795,
+      "precision": 0.3382352941176471,
+      "recall": 0.38333333333333336,
+      "f1": 0.359375,
+      "roc_auc": 0.6933823529411764
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.845,
+      "precision": 0.4166666666666667,
+      "recall": 0.08333333333333333,
+      "f1": 0.1388888888888889,
+      "roc_auc": 0.7033823529411765
+    }
+  },
+  "best_model": "Logistic Regression",
+  "confusion_matrix_best": [
+    [
+      221,
+      119
+    ],
+    [
+      22,
+      38
+    ]
+  ],
+  "top_features_rf": [
+    {
+      "feature": "tenure_months",
+      "importance": 0.2927011826533439
+    },
+    {
+      "feature": "total_charges",
+      "importance": 0.2101540736541619
+    },
+    {
+      "feature": "monthly_charges",
+      "importance": 0.199701212133692
+    },
+    {
+      "feature": "num_support_calls",
+      "importance": 0.06852555897525946
+    },
+    {
+      "feature": "contract_type_Two year",
+      "importance": 0.0402821174485979
+    },
+    {
+      "feature": "tech_support_Yes",
+      "importance": 0.029861101940161804
+    },
+    {
+      "feature": "internet_service_Fiber optic",
+      "importance": 0.025846614282786524
+    },
+    {
+      "feature": "has_dependents_Yes",
+      "importance": 0.022927845890001356
+    },
+    {
+      "feature": "contract_type_One year",
+      "importance": 0.020676492325461412
+    },
+    {
+      "feature": "payment_method_Electronic check",
+      "importance": 0.020508180569448104
+    },
+    {
+      "feature": "senior_citizen",
+      "importance": 0.01853414037577397
+    },
+    {
+      "feature": "payment_method_Mailed check",
+      "importance": 0.018140051098049816
+    }
+  ]
+}
